@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Never take your position for granted and never let any favors you receive go to your head._
+_Even in the grave, all is not lost._
 
-**— Robert Greene**
+**— Edgar Allan Poe**
 <!--QUOTE_END-->
 
 ---
