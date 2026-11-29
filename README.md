@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Even in the grave, all is not lost._
+_Money poisons you when you've got it, and starves you when you haven't._
 
-**— Edgar Allan Poe**
+**— D. H. Lawrence**
 <!--QUOTE_END-->
 
 ---
