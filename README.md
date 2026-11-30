@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Money poisons you when you've got it, and starves you when you haven't._
+_Those who cannot change their minds cannot change anything._
 
-**— D. H. Lawrence**
+**— George Bernard Shaw**
 <!--QUOTE_END-->
 
 ---
