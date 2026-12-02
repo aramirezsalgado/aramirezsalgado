@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Those who cannot change their minds cannot change anything._
+_Failure is a great teacher. If you're open to it every mistake has a lesson to offer._
 
-**— George Bernard Shaw**
+**— Oprah Winfrey**
 <!--QUOTE_END-->
 
 ---
