@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Failure is a great teacher. If you're open to it every mistake has a lesson to offer._
+_Only by attracting the best people will you accomplish great deeds._
 
-**— Oprah Winfrey**
+**— Colin Powell**
 <!--QUOTE_END-->
 
 ---
