@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Only by attracting the best people will you accomplish great deeds._
+_By changing nothing, nothing changes._
 
-**— Colin Powell**
+**— Celestine Chua**
 <!--QUOTE_END-->
 
 ---
