@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_By changing nothing, nothing changes._
+_Live simply, expect little, give much._
 
-**— Celestine Chua**
+**— Norman Vincent Peale**
 <!--QUOTE_END-->
 
 ---
