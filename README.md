@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Live simply, expect little, give much._
+_In the midst of chaos, there is also opportunity._
 
-**— Norman Vincent Peale**
+**— Sun Tzu**
 <!--QUOTE_END-->
 
 ---
