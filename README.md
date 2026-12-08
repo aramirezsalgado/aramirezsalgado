@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_In the midst of chaos, there is also opportunity._
+_Watch your character; it becomes your destiny._
 
-**— Sun Tzu**
+**— Tibetan Proverb**
 <!--QUOTE_END-->
 
 ---
