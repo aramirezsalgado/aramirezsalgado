@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Watch your character; it becomes your destiny._
+_Darkness is the absence of light._
 
-**— Tibetan Proverb**
+**— Kamal Ravikant**
 <!--QUOTE_END-->
 
 ---
