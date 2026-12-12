@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Darkness is the absence of light._
+_I didn't get there by wishing for it or hoping for it, but by working for it._
 
-**— Kamal Ravikant**
+**— Estee Lauder**
 <!--QUOTE_END-->
 
 ---
