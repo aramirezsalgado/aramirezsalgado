@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_I am not the outcome. I am never the result. I am only the effort._
+_Better a diamond with a flaw than a pebble without one._
 
-**— Kamal Ravikant**
+**— Chinese Proverb**
 <!--QUOTE_END-->
 
 ---
