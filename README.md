@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Better a diamond with a flaw than a pebble without one._
+_Even the finest sword plunged into salt water will eventually rust._
 
-**— Chinese Proverb**
+**— Sun Tzu**
 <!--QUOTE_END-->
 
 ---
