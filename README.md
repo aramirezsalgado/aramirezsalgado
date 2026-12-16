@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Even the finest sword plunged into salt water will eventually rust._
+_The worst part of success is trying to find someone who is happy for you._
 
-**— Sun Tzu**
+**— Bette Midler**
 <!--QUOTE_END-->
 
 ---
