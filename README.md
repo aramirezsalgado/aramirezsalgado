@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_The worst part of success is trying to find someone who is happy for you._
+_He who has overcome his fears will truly be free._
 
-**— Bette Midler**
+**— Aristotle**
 <!--QUOTE_END-->
 
 ---
