@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_The secret of getting ahead is getting started._
+_See what you're doing wrong, laugh at it, change and do better._
 
-**— Mark Twain**
+**— Spencer Johnson**
 <!--QUOTE_END-->
 
 ---
