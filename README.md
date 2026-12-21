@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_See what you're doing wrong, laugh at it, change and do better._
+_Hardly anybody recognizes the most significant moments of their life at the time they happen._
 
-**— Spencer Johnson**
+**— W.P. Kinsella**
 <!--QUOTE_END-->
 
 ---
