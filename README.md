@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Hardly anybody recognizes the most significant moments of their life at the time they happen._
+_Begin at once to live, and count each separate day as a separate life._
 
-**— W.P. Kinsella**
+**— Seneca**
 <!--QUOTE_END-->
 
 ---
