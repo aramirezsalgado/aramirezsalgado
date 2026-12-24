@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Rivers know this: there is no hurry. We shall get there some day._
+_The first rule of handling conflict is don't hang around people who are constantly engaging in conflict._
 
-**— A.A. Milne**
+**— Naval Ravikant**
 <!--QUOTE_END-->
 
 ---
