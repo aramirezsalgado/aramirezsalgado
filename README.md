@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_We suffer for the simple reason that suffering is biologically useful. It is nature's preferred agent for inspiring change._
+_Go confidently in the direction of your dreams! Live the life you've imagined._
 
-**— Mark Manson**
+**— Henry David Thoreau**
 <!--QUOTE_END-->
 
 ---
