@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Go confidently in the direction of your dreams! Live the life you've imagined._
+_I like the dreams of the future better than the history of the past._
 
-**— Henry David Thoreau**
+**— Thomas Jefferson**
 <!--QUOTE_END-->
 
 ---
