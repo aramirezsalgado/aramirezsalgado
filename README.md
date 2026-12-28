@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_I like the dreams of the future better than the history of the past._
+_I love fools' experiments. I am always making them._
 
-**— Thomas Jefferson**
+**— Charles Darwin**
 <!--QUOTE_END-->
 
 ---
