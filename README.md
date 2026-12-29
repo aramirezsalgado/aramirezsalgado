@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_I love fools' experiments. I am always making them._
+_Freedom is the open window through which pours the sunlight of the human spirit and human dignity._
 
-**— Charles Darwin**
+**— Herbert Hoover**
 <!--QUOTE_END-->
 
 ---
