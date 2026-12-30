@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Freedom is the open window through which pours the sunlight of the human spirit and human dignity._
+_Always look on the bright side of things. If you can't comprehend this, polish that which has become dull until it begins to shine._
 
-**— Herbert Hoover**
+**— Zen Proverb**
 <!--QUOTE_END-->
 
 ---
