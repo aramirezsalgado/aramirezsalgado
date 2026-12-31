@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_Always look on the bright side of things. If you can't comprehend this, polish that which has become dull until it begins to shine._
+_The universe doesn't give you what you ask for with your thoughts - it gives you what you demand with your actions._
 
-**— Zen Proverb**
+**— Steve Maraboli**
 <!--QUOTE_END-->
 
 ---
