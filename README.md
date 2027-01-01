@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_The universe doesn't give you what you ask for with your thoughts - it gives you what you demand with your actions._
+_When you are totally at peace with yourself, nothing can shake you._
 
-**— Steve Maraboli**
+**— Deepam Chaterjee**
 <!--QUOTE_END-->
 
 ---
