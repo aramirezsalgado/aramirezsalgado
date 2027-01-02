@@ -6,9 +6,9 @@ I'm an educator, researcher, and builder of creative AI + IoT + edge AI learning
 
 ### Quote of the Day
 <!--QUOTE_START-->
-_When you are totally at peace with yourself, nothing can shake you._
+_The less people know, the more stubbornly they know it._
 
-**— Deepam Chaterjee**
+**— Osho**
 <!--QUOTE_END-->
 
 ---
